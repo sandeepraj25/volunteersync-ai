@@ -1,6 +1,12 @@
 # 🚀 VolunteerSync AI  
 ### Smart Volunteer Coordination Platform for NGOs
 
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![React](https://img.shields.io/badge/frontend-React-blue)
+![Node.js](https://img.shields.io/badge/backend-Node.js-green)
+![MongoDB](https://img.shields.io/badge/database-MongoDB-darkgreen)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
 VolunteerSync AI is a full-stack web application designed to help NGOs efficiently manage and allocate volunteers using an intelligent matching system. It reduces manual coordination effort and ensures the right volunteers are assigned to the right tasks.
 
 ---
